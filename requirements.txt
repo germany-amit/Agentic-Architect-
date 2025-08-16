@@ -1,0 +1,10 @@
+streamlit==1.37.1
+pandas==2.2.2
+numpy==1.26.4
+requests==2.32.3
+pyvis==0.3.2
+transformers==4.42.4
+sentencepiece==0.2.0
+# NOTE: If Streamlit Cloud build fails to auto-resolve a backend for transformers,
+# uncomment a CPU build of torch (large download) OR disable the LLM toggle in the app.
+# torch==2.2.2
